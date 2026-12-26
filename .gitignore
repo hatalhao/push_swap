@@ -52,4 +52,10 @@ Mkfile.old
 dkms.conf
 
 # VS CODE
-.vscode
+.vscode/
+
+# macOS
+.DS_Store
+.macos
+/push_swap
+/checker
